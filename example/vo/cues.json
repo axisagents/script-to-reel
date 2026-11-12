@@ -1,0 +1,54 @@
+{
+ "voice": "en-US-AvaNeural",
+ "end": 9.012,
+ "cues": [
+  {
+   "t": 0.3,
+   "dur": 2.879,
+   "file": "00.wav",
+   "text": "your page loads. he reads one line.",
+   "chunks": [
+    {
+     "t": 0.33,
+     "text": "your page loads"
+    },
+    {
+     "t": 1.889,
+     "text": "he reads one line"
+    }
+   ]
+  },
+  {
+   "t": 3.429,
+   "dur": 2.355,
+   "file": "01.wav",
+   "text": "three seconds. then he leaves.",
+   "chunks": [
+    {
+     "t": 3.459,
+     "text": "three seconds"
+    },
+    {
+     "t": 4.694,
+     "text": "then he leaves"
+    }
+   ]
+  },
+  {
+   "t": 6.135,
+   "dur": 2.777,
+   "file": "02.wav",
+   "text": "make the first line count. start with the hook.",
+   "chunks": [
+    {
+     "t": 6.165,
+     "text": "make the first line count"
+    },
+    {
+     "t": 7.719,
+     "text": "start with the hook"
+    }
+   ]
+  }
+ ]
+}

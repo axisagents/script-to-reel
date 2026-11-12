@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+scene.html
+out/
+!example/out/
+vo/
+!example/vo/
+cues.js
+!example/cues.js

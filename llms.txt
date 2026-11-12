@@ -1,0 +1,16 @@
+# line motion kit
+
+> Make short vertical videos (1080x1920, 60 fps) from code: write the script in `lines.py` and the animation in `scene.js`; the kit generates a free edge-tts voiceover, times captions and scenes to the real word boundaries, renders frames in headless Chrome and mixes music and sound cues with ffmpeg. Line-art style: white icons on black, one gliding dot. 70+ built-in drawings. MIT.
+
+## Docs
+
+- [README](README.md): quickstart, lines.py format, full scene.js and icons API, gotchas
+- [AGENTS.md](AGENTS.md): workflow commands and rules for AI agents
+- [Example](example/): a complete 10 s video (lines.py, scene.js)
+
+## Code
+
+- [kit/voice.py](kit/voice.py): TTS and word timing, writes cues.js
+- [kit/render.py](kit/render.py): still preview sheets and full mp4 render
+- [kit/lib.js](kit/lib.js): canvas library (primitives, scenes, dot, captions, sfx)
+- [kit/icons.js](kit/icons.js): second icon set, see gallery/

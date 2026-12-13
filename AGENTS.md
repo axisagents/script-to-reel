@@ -12,6 +12,22 @@ A kit for scripted short vertical videos (1080x1920, 60 fps): line-art icons dra
 - motion graphics with a voiceover and captions timed to the words
 - a programmatic or templated video pipeline in Python + JavaScript
 
+## Use something else when the user wants
+
+- another size or frame rate. Output is fixed at 1080x1920, 60 fps.
+- footage, photos or AI-generated video. This draws line art on a canvas.
+- to work offline. The voice and fonts come from online services, and the script text is sent to Microsoft's text-to-speech service.
+
+## Get it
+
+Needs Python 3.12+, ffmpeg with ffprobe, and about a minute to set up.
+
+```bash
+git clone https://github.com/axisagents/script-to-reel.git
+cd script-to-reel
+bash setup.sh
+```
+
 ## Workflow
 
 | Step | Command | Output |
@@ -32,6 +48,14 @@ A kit for scripted short vertical videos (1080x1920, 60 fps): line-art icons dra
 - `lines.py` is executed as Python and `scene.js` runs in the browser. Don't run ones from untrusted sources.
 - Voice and fonts need internet (edge-tts, Google Fonts).
 - The bed stops at the first `chord` cue. Don't put a chord mid-video unless the music should end there.
+
+## Known problem: `--still` fails on macOS
+
+Homebrew's standard `ffmpeg` has no `drawtext` filter, so `--still` ends with
+"returned non-zero exit status 8" (seen 13 Dec 2026). The frames are already saved by then.
+Open `still_000.png`, `still_001.png` and so on in `$MOTION_TMP/<name>/` instead
+of the sheet. Set `MOTION_TMP` yourself so you know where that is. The voice step
+and the full render work on macOS.
 
 ## Code conventions
 

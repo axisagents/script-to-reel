@@ -1,4 +1,4 @@
-# line motion kit
+# script-to-reel
 
 > Make short vertical videos (1080x1920, 60 fps) from code: write the script in `lines.py` and the animation in `scene.js`; the kit generates a free edge-tts voiceover, times captions and scenes to the real word boundaries, renders frames in headless Chrome and mixes music and sound cues with ffmpeg. Line-art style: white icons on black, one gliding dot. 70+ built-in drawings. MIT.
 

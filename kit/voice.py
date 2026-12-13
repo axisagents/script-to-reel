@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""line motion kit: voiceover. The voice sets the clock.
+"""script-to-reel: voiceover. The voice sets the clock.
 usage: python kit/voice.py <reel_dir>
 Reads <reel_dir>/lines.py:  VOICE (optional, default presets.VOICE), START (0.3), SEG_GAP (.09),
   LINES = [(chunks, gap_after, default_delivery), ...]

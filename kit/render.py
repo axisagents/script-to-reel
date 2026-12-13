@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""line motion kit: renderer. scene.html render(t) -> headless Chrome (playwright) -> ffmpeg, 60 fps; audio from audio.py.
+"""script-to-reel: renderer. scene.html render(t) -> headless Chrome (playwright) -> ffmpeg, 60 fps; audio from audio.py.
 usage: python kit/render.py <reel_dir>                 # full render -> <reel_dir>/out/<name>.mp4 + _sheet.jpg
        python kit/render.py <reel_dir> --still 1.5,4.3  # one tiled preview sheet -> $MOTION_TMP/<name>/stills.jpg
        options: --no-vo (bed + cues only), --name <file stem>, --keep (keep still PNGs)

@@ -1,4 +1,4 @@
-# AGENTS.md — line motion kit
+# AGENTS.md — script-to-reel
 
 Notes for AI coding agents (Claude Code, Codex, Cursor, Hermes, ...) working on or with this repo.
 

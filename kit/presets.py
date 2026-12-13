@@ -1,4 +1,4 @@
-"""line motion kit: voice delivery presets. (rate, pitch, volume) for edge-tts prosody, calibrated on en-US-AvaNeural
+"""script-to-reel: voice delivery presets. (rate, pitch, volume) for edge-tts prosody, calibrated on en-US-AvaNeural
 (about 152 wpm overall). Other voices: keep the shape, shift all rates together.
 Tonality map: night/intimate = HUSH, lists/facts = DRY, story = TELL, reveal = PUNCH, relief = WARM, aside = SOFT, CTA/hope = LIFT.
 lines.py does `from presets import *`."""

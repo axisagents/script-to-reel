@@ -1,4 +1,4 @@
-// line motion kit: icons.js. Second drawing set, loaded after lib.js. Same rules: line art, p = draw-on 0..1,
+// script-to-reel: icons.js. Second drawing set, loaded after lib.js. Same rules: line art, p = draw-on 0..1,
 // pure functions of their arguments. UI parts take a top-left (x,y); objects take a centre (x,y) and a size s.
 // Items that move on their own take t (seconds) and t0 (start time).
 

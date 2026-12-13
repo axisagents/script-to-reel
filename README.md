@@ -1,4 +1,4 @@
-# line motion kit
+# script-to-reel
 
 Make short vertical videos (1080x1920, 60 fps) in a line-art style: white line icons draw onto a black screen, one dot glides between them, captions follow the voiceover, and a small music bed with sound cues plays under it.
 
@@ -15,7 +15,7 @@ Good for animated explainers, Instagram Reels, YouTube Shorts and TikToks made f
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.12+
 - ffmpeg (with ffprobe)
 - Google Chrome, or let `setup.sh` install Playwright's Chromium
 - An internet connection for the voice (edge-tts uses Microsoft's online neural voices)
@@ -25,16 +25,16 @@ Tested on Linux. macOS should work. Windows is untested.
 ## Quickstart
 
 ```bash
-git clone <this repo> line-motion-kit
-bash line-motion-kit/setup.sh                        # venv in line-motion-kit/.venv
-PY=line-motion-kit/.venv/bin/python
+git clone https://github.com/axisagents/script-to-reel
+bash script-to-reel/setup.sh                        # venv in script-to-reel/.venv
+PY=script-to-reel/.venv/bin/python
 
-python3 line-motion-kit/new_reel.py my-reel          # scaffold my-reel/lines.py + scene.js
+python3 script-to-reel/new_reel.py my-reel          # scaffold my-reel/lines.py + scene.js
 # edit my-reel/lines.py, then:
-$PY line-motion-kit/kit/voice.py my-reel             # TTS -> my-reel/vo/, my-reel/cues.js (sets the clock)
+$PY script-to-reel/kit/voice.py my-reel             # TTS -> my-reel/vo/, my-reel/cues.js (sets the clock)
 # edit my-reel/scene.js, then preview cheaply:
-$PY line-motion-kit/kit/render.py my-reel --still 1,4,8,12   # one tiled preview sheet
-$PY line-motion-kit/kit/render.py my-reel            # full: my-reel/out/my-reel.mp4 + _sheet.jpg
+$PY script-to-reel/kit/render.py my-reel --still 1,4,8,12   # one tiled preview sheet
+$PY script-to-reel/kit/render.py my-reel            # full: my-reel/out/my-reel.mp4 + _sheet.jpg
 ```
 
 `example/` is a working 10 s video that shows every piece. Copy from it. To rebuild it: `$PY kit/voice.py example && $PY kit/render.py example`.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Scaffold a new reel folder with lines.py + scene.js templates.
-usage: python3 new_reel.py <dir>      e.g. python3 line-motion-kit/new_reel.py my-first-reel"""
+usage: python3 new_reel.py <dir>      e.g. python3 script-to-reel/new_reel.py my-first-reel"""
 import os, sys
 if len(sys.argv) < 2: sys.exit(__doc__)
 KIT = os.path.dirname(os.path.abspath(__file__))

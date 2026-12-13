@@ -1,4 +1,4 @@
-// line motion kit: lib.js. Loaded before every reel's scene.js (render.py concatenates head + logo.js + lib.js + scene.js).
+// script-to-reel: lib.js. Loaded before every reel's scene.js (render.py concatenates head + logo.js + lib.js + scene.js).
 // Look: black ground, thin white line icons that draw on, one white dot that never jumps, soft halos, short captions.
 // Everything is a pure function of t, so any frame renders on its own (stills, scrubbing, 60 fps export).
 // A reel's scene.js only adds scenes, dot holds and sound cues, then calls KIT.start({...}). See example/scene.js.

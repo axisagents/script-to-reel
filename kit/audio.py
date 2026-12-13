@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""line motion kit: audio. Bed (112 bpm, D-Bm-G-A), sound cues from window.EVENTS, voiceover mixed with ducking.
+"""script-to-reel: audio. Bed (112 bpm, D-Bm-G-A), sound cues from window.EVENTS, voiceover mixed with ducking.
   - voiceover is normalised by ONE global peak across all lines, so per-phrase volume presets in lines.py survive.
   - 'bed_stop' event ends the music (falls back to the first 'chord', else D-2).
   - 'hush' event with d=<seconds> drops bed + pad to silence for d seconds (0.25 s fades), e.g. a storyboard pause.
